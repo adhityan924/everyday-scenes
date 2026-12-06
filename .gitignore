@@ -1,0 +1,14 @@
+/TAVUS-IDEATION-PRIVATE.md
+/TAKE-HOME-PLAN.md
+/docs/V2-REVIEW.md
+/docs/VERIFICATION-HISTORY.md
+/output/pdf/
+/tmp/
+/output/my-pace-reviewer.zip
+/output/review/*
+!/output/review/cafe-practice-mobile.jpg
+!/output/review/supporter-progress.jpg
+.DS_Store
+__pycache__/
+.env*
+!.env.example

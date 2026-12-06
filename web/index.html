@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Practice everyday conversations at your own pace.">
+  <title>Everyday Scenes | Everyday conversation practice</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="site-nav shell">
+      <a class="brand" href="#home" aria-label="Everyday Scenes home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        Everyday Scenes
+      </a>
+      <nav aria-label="Main navigation">
+        <a id="courses-nav" href="#courses">Courses</a>
+        <a id="help-nav" href="#help">Parent and teacher help</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main-content" tabindex="-1">
+    <div id="page-content"></div>
+    <div class="course-screen" id="course-screen" hidden>
+      <div id="course-header"></div>
+      <section class="panel activity" id="course-activity" aria-labelledby="activity-title"></section>
+    </div>
+    <section id="practice-video" aria-labelledby="video-title" hidden>
+      <div class="page-header">
+        <button class="button outline back-link" type="button" data-action="back-from-video" id="back-from-video">Back to course</button>
+        <h1 id="video-title" tabindex="-1">Practice with Maya</h1>
+        <p id="video-situation"></p>
+        <p class="small" id="video-time-limit"></p>
+      </div>
+      <p class="small" id="video-status" role="status"></p>
+      <div id="video-player" hidden></div>
+    </section>
+  </main>
+  <div id="announcement" class="sr-only" role="status"></div>
+  <noscript><p class="shell">Turn on JavaScript to open the practice activities.</p></noscript>
+</body>
+</html>
