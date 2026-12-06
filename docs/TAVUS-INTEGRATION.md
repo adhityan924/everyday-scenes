@@ -39,7 +39,7 @@ Use Maker for manual configuration. It supports previewing and publishing drafts
 | Path | Hosting and tradeoff |
 | --- | --- |
 | **Tavus Landing Page** | A standalone PAL conversation on a Tavus-hosted link. Use it for a quick conversation preview when useful. It exposes the PAL directly. The Everyday Scenes course picker, supports, and checked retry live on the Everyday Scenes site. [Tavus Landing Page](https://docs.tavus.io/sections/deployments/landing-page) |
-| **Managed Embed in Everyday Scenes** | Recommended for the take-home. Publish `web/` as a static site at the root of an HTTPS origin and add the approved Embed. Tavus hosts the call on a dedicated screen reached from welcome, a course, or the written recap. The Python server and disabled endpoints remain local development tools. Publish the source repository as a separate deliverable. [Tavus web app quickstart](https://docs.tavus.io/sections/conversational-video-interface/quickstart/build-first-app) |
+| **Managed Embed in Everyday Scenes** | GitHub Pages serves `web/` under `/everyday-scenes/`. Tavus hosts calls on a dedicated screen reached from welcome, a course, or the written recap. The Python server and session stubs serve local development. [Tavus web app quickstart](https://docs.tavus.io/sections/conversational-video-interface/quickstart/build-first-app) |
 | **Custom conversation API** | Useful if later requirements demand server-owned authorization or call orchestration. It adds a backend and key management. [Tavus Create Conversation](https://docs.tavus.io/api-reference/conversations/create-conversation) |
 
 The authored parent and teacher guide already supports setup. A future support PAL could explain the available supports on **Parent and teacher help**.

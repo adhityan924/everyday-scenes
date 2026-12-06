@@ -6,7 +6,7 @@ I chose this after seeing families in rural India struggle to find educational s
 
 All five courses offer written practice and optional live roleplay with Maya. Everyday Scenes checks written choices and saves progress. Maya uses Tavus Knowledge to run each roleplay. [Tavus setup](docs/TAVUS-INTEGRATION.md#connect-the-tested-bridge) · [Verification](docs/VERIFICATION.md#current-tavus-integration-check)
 
-[Three-minute demo](docs/WALKTHROUGH.md#present-everyday-scenes-in-three-minutes) · [Run locally](#run-locally) · [Project documents](docs/README.md)
+[Open Everyday Scenes](https://adhityan924.github.io/everyday-scenes/) · [Three-minute demo](docs/WALKTHROUGH.md#present-everyday-scenes-in-three-minutes) · [Run locally](#run-locally) · [Project documents](docs/README.md)
 
 ## Start here
 

@@ -1,5 +1,9 @@
 # Local verification
 
+## Hosted browser check
+
+GitHub Pages published the app over HTTPS from the personal Everyday Scenes repository. Chrome loaded all five course images under the project path and completed both written café rounds through the recap. The Pages workflow passed the 28 Node tests. The five Python HTTP tests passed locally. [Hosted app](https://adhityan924.github.io/everyday-scenes/) · [Publishing run](https://github.com/adhityan924/everyday-scenes/actions/runs/47615648062)
+
 ## Current Tavus integration check
 
 ### Local call limits and provider failures
