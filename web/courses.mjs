@@ -4,7 +4,7 @@ export const COURSES = [
     title: 'Order at the Café',
     setting: 'Café',
     description: 'Practice choosing another drink when your first choice is sold out.',
-    image: '/assets/cafe.webp',
+    image: './assets/cafe.webp',
     role: 'Cashier',
     roleplay: {
       scene: 'café',
@@ -53,7 +53,7 @@ export const COURSES = [
     title: 'Ask for supplies at the school office',
     setting: 'School office',
     description: 'Practice asking for a class supply when one of the options is unavailable.',
-    image: '/assets/school.webp',
+    image: './assets/school.webp',
     role: 'School office staff member',
     roleplay: {
       scene: 'school office',
@@ -102,7 +102,7 @@ export const COURSES = [
     title: 'Ask about a bus change',
     setting: 'Getting around',
     description: 'Check which bus still goes to your stop when a route is cancelled.',
-    image: '/assets/bus.jpg',
+    image: './assets/bus.jpg',
     role: 'Station staff member',
     roleplay: {
       scene: 'bus stop',
@@ -153,7 +153,7 @@ export const COURSES = [
     title: 'Ask for clearer instructions at work',
     setting: 'At work',
     description: 'Practice asking a supervisor to show, explain or write down a task.',
-    image: '/assets/work.jpg',
+    image: './assets/work.jpg',
     role: 'Supervisor',
     roleplay: {
       scene: 'workplace',
@@ -204,7 +204,7 @@ export const COURSES = [
     title: 'Book a clinic appointment',
     setting: 'Clinic',
     description: 'Practice asking for another appointment time when your first choice is full.',
-    image: '/assets/clinic.jpg',
+    image: './assets/clinic.jpg',
     role: 'Receptionist',
     roleplay: {
       scene: 'clinic',

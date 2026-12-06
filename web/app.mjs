@@ -159,7 +159,7 @@ function renderHome() {
           <h1 id="page-title" tabindex="-1">Practice everyday conversations</h1>
           <p>Try what to say when plans change, like ordering another drink when your first choice is sold out.</p>
         </div>
-        <img src="/assets/cafe.webp" alt="" width="1200" height="800">
+        <img src="./assets/cafe.webp" alt="" width="1200" height="800">
       </header>
       <div class="course-grid welcome-choices">
         <a class="course-card" href="#courses" aria-labelledby="welcome-practice" aria-describedby="welcome-practice-description">
@@ -249,7 +249,7 @@ function renderHelp() {
         <p>Ask the learner how they want help. For advice about a specific learner, speak with their teacher or a supporter they choose.</p>
         <details class="screen-guide">
           <summary>See the setup screen</summary>
-          <img src="/assets/setup-walkthrough.jpg" width="1280" height="1396" loading="lazy" alt="Set up practice shows course choices, practice levels and a preview of the optional answer pictures.">
+          <img src="./assets/setup-walkthrough.jpg" width="1280" height="1396" loading="lazy" alt="Set up practice shows course choices, practice levels and a preview of the optional answer pictures.">
         </details>
       </aside>
     </div>`;
