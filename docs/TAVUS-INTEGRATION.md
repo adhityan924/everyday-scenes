@@ -4,7 +4,7 @@ Everyday Scenes runs with the [local setup](../README.md#run-locally). Each of t
 
 ## Who creates and uses the PAL
 
-A **PAL** is the configured agent. A **deployment** determines how people reach it. A **conversation** is one call. One practice PAL, Maya, serves the local app through a managed Embed. A learner can open a course or choose a scene with Maya in Open practice. [Tavus PAL Maker](https://www.tavus.io/pal-maker) · [Deployment overview](https://docs.tavus.io/sections/deployments/overview)
+A **PAL** is the configured agent. A **deployment** determines how people reach it. A **conversation** is one call. One practice PAL, Maya, serves the local and reviewer sites through separate managed Embeds. A learner can open a course or choose a scene with Maya in Open practice. [Tavus PAL Maker](https://www.tavus.io/pal-maker) · [Deployment overview](https://docs.tavus.io/sections/deployments/overview)
 
 | Person | Where they go | What they do |
 | --- | --- | --- |
@@ -92,6 +92,8 @@ Written choices, confirmations and hints stay in Everyday Scenes. For course vid
 [`web/tavus.mjs`](../web/tavus.mjs) loads the pinned SDK and manages call events. [`web/tavus-config.mjs`](../web/tavus-config.mjs) holds the public deployment ID. The player loads after the learner chooses **Practice with Maya**. The automated tests use a stand-in for the Embed to exercise call events.
 
 The local Embed uses [Maya](https://maker.tavus.io/dev/pals/update?pal_id=p02109bfbd38). It allows `http://127.0.0.1:8000` and one concurrent call of up to three minutes. Additional calls use the Tavus account's conversation credit balance. Both daily limit fields are blank. Device check is on and visitor memory is off. The app requests captions on and the camera off at entry. Maya uses the authored scenes in Tavus Knowledge.
+
+The reviewer Embed allows `https://adhityan924.github.io`. It uses the same Maya PAL with visitor memory off, no preset scene, one call at a time, and a three-minute call limit. It allows eight starts per day total and four per visitor. GitHub Pages serves the app at `/everyday-scenes/`. Tavus matches the origin, which excludes that path. [Reviewer site](https://adhityan924.github.io/everyday-scenes/) · [Tavus deployment protections](https://docs.tavus.io/sections/deployments/overview#protecting-your-deployment)
 
 The video screen states the duration before joining. About 150 seconds after joining, the app shows one notice and sends the same words to Maya through `conversation.echo`. Tavus enforces the cutoff. Leaving or ending the call clears its pending warning. The return screen explains how to start a fresh call. The app saves written milestones and starts each video conversation fresh. [Tavus host communication](https://docs.tavus.io/sections/deployments/host-communication) · [Echo interaction](https://docs.tavus.io/sections/event-schemas/conversation-echo)
 

@@ -10,7 +10,7 @@ The Python process serves files from `web/` and the disabled Tavus endpoints on 
 | Content and data | Authored courses and guide answers in JavaScript. The active exercise lives in browser memory. Fictional nicknames and confirmed rounds are stored in browser local storage. |
 | Local serving | Python 3 standard-library HTTP server on `127.0.0.1:8000`, with local Tavus status and session stubs. |
 | Tests | Node.js built-in test runner for lesson, guide and Embed adapter behavior, Python `unittest` for the HTTP contract, and browser walkthroughs. |
-| Video practice | Tavus PAL Maker holds Maya's configuration. Everyday Scenes lazy-loads a pinned, integrity-checked managed Embed and supplies its public deployment ID. The deployment allows the local loopback origin. |
+| Video practice | Tavus PAL Maker holds Maya's configuration. Everyday Scenes lazy-loads a pinned, integrity-checked managed Embed and selects the public deployment ID for the local or reviewer origin. |
 | Reviewer site | GitHub Pages serves `web/` over HTTPS under `/everyday-scenes/`. The publishing workflow checks lesson behavior and uploads those browser files. Relative URLs work on both the hosted site and the local server. |
 
 ```mermaid

@@ -24,13 +24,13 @@ From this folder, run the following command with Python 3.
 python3 app.py
 ```
 
-Open [Everyday Scenes on localhost](http://127.0.0.1:8000). Choose **Start practicing** to browse courses, **Set up for a learner** to choose supports and view progress, or **Open practice with Maya** to choose a scene in a video call. Video is configured for this exact address. Press Control-C in the terminal to stop the server. The local demo uses Python's standard library and browser-native JavaScript.
+Open [Everyday Scenes on localhost](http://127.0.0.1:8000). Choose **Start practicing** to browse courses, **Set up for a learner** to choose supports and view progress, or **Open practice with Maya** to choose a scene in a video call. Use this exact address for local video. Press Control-C in the terminal to stop the server. The local demo uses Python's standard library and browser-native JavaScript.
 
 ## Reviewer paths
 
 **Course video.** Choose **Start practicing**, open a course, then choose **Practice with Maya**. This option is also available from the written recap. The back button above the video ends the call and returns to your starting screen. [Live acceptance checklist](docs/WALKTHROUGH.md#verify-open-practice-and-the-other-courses)
 
-The localhost Embed allows one call at a time, for up to three minutes per call. It uses the Tavus account's available conversation credits. When Tavus reports exhausted credits, the app explains why video is unavailable and leaves written practice available. The app gives one heads-up before the end of a call.
+The public demo allows one Maya call at a time, up to three minutes per call, and four starts per visitor per day within its eight-start daily limit. Both deployments use Tavus conversation credits. When a limit is reached or credits run out, written practice remains available. [Video configuration and limits](docs/TAVUS-INTEGRATION.md#connect-the-tested-bridge)
 
 **Written practice and learner progress.**
 
