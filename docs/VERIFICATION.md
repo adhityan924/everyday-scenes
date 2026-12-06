@@ -4,6 +4,8 @@
 
 GitHub Pages published the app over HTTPS from the personal Everyday Scenes repository. Chrome loaded all five course images under the project path and completed both written café rounds through the recap. The Pages workflow passed the 28 Node tests. The five Python HTTP tests passed locally. [Hosted app](https://adhityan924.github.io/everyday-scenes/) · [Publishing run](https://github.com/adhityan924/everyday-scenes/actions/runs/47615648062)
 
+Chrome opened **Practice with Maya** from the hosted café and joined a live Tavus call with both local media devices off. Maya greeted the visitor and replied to a typed practice question about the available drinks. **Back to course** closed the player and returned to written practice. Tavus recorded one start on the reviewer Embed and marked the call ended. Follow the microphone and card steps in the walkthrough for a spoken acceptance check. [Maya release](https://github.com/adhityan924/everyday-scenes/actions/runs/47616114582) · [Live checklist](WALKTHROUGH.md#verify-the-live-café)
+
 ## Current Tavus integration check
 
 ### Local call limits and provider failures
