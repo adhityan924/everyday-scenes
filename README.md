@@ -2,11 +2,15 @@
 
 Everyday Scenes helps people with Down syndrome rehearse what to say when an everyday situation changes. At the café, coffee is sold out. The learner can ask what else is available, take a moment, and confirm a new choice. A parent, teacher, or chosen supporter can prepare the lesson and see which rounds the learner finished.
 
-I chose this after seeing families in rural India struggle to find educational support close to home. Everyday Scenes explores whether short, repeatable conversations can give people another chance to practise a situation they will face. [Why I chose this](docs/PRODUCT.md#everyday-scenes-product-brief)
-
 All five courses offer written practice and optional live roleplay with Maya. Everyday Scenes checks written choices and saves progress. Maya uses Tavus Knowledge to run each roleplay. [Tavus setup](docs/TAVUS-INTEGRATION.md#connect-the-tested-bridge) · [Verification](docs/VERIFICATION.md#current-tavus-integration-check)
 
-[Open Everyday Scenes](https://adhityan924.github.io/everyday-scenes/) · [Three-minute demo](docs/WALKTHROUGH.md#present-everyday-scenes-in-three-minutes) · [Run locally](#run-locally) · [Project documents](docs/README.md)
+[Open Everyday Scenes](https://adhityan924.github.io/everyday-scenes/) · [Three-minute demo](docs/WALKTHROUGH.md#present-everyday-scenes-in-three-minutes) · [Architecture](docs/ARCHITECTURE.md) · [Project documents](docs/README.md)
+
+## Why I built this
+
+I’m from rural Tamil Nadu. Through my mother’s small business, I met families raising children with Down syndrome. Parents told me about a school they hoped could help, roughly 200 miles away, that already had more applicants than places. At home, they were looking for ways to practise the moments that come up every day, like what to say when your usual order is unavailable or when the bus route changes.
+
+I built Everyday Scenes so learners can rehearse those moments, ask for time or help, and decide what to do next. Tamil is my mother tongue, so I configured Maya’s Tavus video conversations to include Tamil alongside English, Hindi, Telugu, Kannada, and Malayalam. The app’s written lessons are in English. [Product brief](docs/PRODUCT.md#why-i-picked-this) · [Tavus language support](https://docs.tavus.io/sections/conversational-video-interface/language-support)
 
 ## Start here
 

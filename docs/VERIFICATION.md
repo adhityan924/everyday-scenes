@@ -6,6 +6,8 @@ GitHub Pages published the app over HTTPS from the personal Everyday Scenes repo
 
 Chrome opened **Practice with Maya** from the hosted café and joined a live Tavus call with both local media devices off. Maya greeted the visitor and replied to a typed practice question about the available drinks. **Back to course** closed the player and returned to written practice. Tavus recorded one start on the reviewer Embed and marked the call ended. Follow the microphone and card steps in the walkthrough for a spoken acceptance check. [Maya release](https://github.com/adhityan924/everyday-scenes/actions/runs/47616114582) · [Live checklist](WALKTHROUGH.md#verify-the-live-café)
 
+In a separate hosted call, a typed Tamil café question elicited a Tamil response that mentioned an available drink. The test observed Maya's utterance through the live Embed with the microphone and camera off. The saved PAL configuration includes English, Hindi, Tamil, Telugu, Kannada, and Malayalam. [Tavus language support](https://docs.tavus.io/sections/conversational-video-interface/language-support)
+
 ## Current Tavus integration check
 
 ### Local call limits and provider failures

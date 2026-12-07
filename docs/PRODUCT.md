@@ -2,12 +2,13 @@
 
 **A place to rehearse an everyday conversation.** Everyday Scenes is for people with Down syndrome who want to try a real-life situation with enough time to choose and ask for help. A parent, teacher, or chosen supporter can prepare the activity. The learner decides when to start, what help to use, and what to confirm.
 
-> [!NOTE]
-> **Why I picked this**
->
-> I know someone with a disability who works at my mother’s office in rural India. I’ve seen how hard it can be for parents there to find a school that can support their child. Sometimes they have to look in a bigger city, and the schools they find are already full. YouTube is one place they turn to for help, and learning that way can still be hard.
->
-> That’s why I wanted to build Everyday Scenes. I imagined practising something familiar, like ordering at a café. If the first choice is sold out, the learner can take a moment, ask for a hint, and try again. I want the Tavus PAL to notice what the learner did well and offer a gentle next step when they get stuck. To me, that’s a worthwhile use of AI. It could give someone more chances to build confidence in a situation they’ll actually face.
+## Why I picked this
+
+I’m from rural Tamil Nadu. Through my mother’s small business, I met families raising children with Down syndrome. Parents told me about a school in a city roughly 200 miles away that they hoped could support their child. The school already had more applicants than places. At home, families were trying to work out what to practise and how to help when a routine changed.
+
+That made me think about the everyday moments that can be hard to rehearse. If you go to a café expecting coffee and it’s sold out, you might want time to think, a reminder of what you can ask, or another chance to try. I built Everyday Scenes to give learners those choices in a fictional setting. The goal is to make it easier to decide what to say when a similar moment happens in real life.
+
+Tamil is my mother tongue, and it mattered to me that practice could happen in the language someone actually uses at home. Maya’s Tavus conversations are configured for Tamil, English, Hindi, Telugu, Kannada, and Malayalam. Written lessons in the current prototype are in English. I’d like to see whether this kind of practice can help families who have limited access to specialist support, in Tamil Nadu and elsewhere. A pilot with learners and supporters would help us find out. [Tavus language support](https://docs.tavus.io/sections/conversational-video-interface/language-support)
 
 ## Why explore this
 
