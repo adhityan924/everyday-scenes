@@ -1,6 +1,8 @@
 # Everyday Scenes
 
-Everyday Scenes helps people with Down syndrome rehearse what to say when a familiar plan changes. If the café runs out of coffee, a learner can ask what else is available, take time to think, and practise ordering something they want.
+People with Down syndrome who live far from specialist support can struggle to find someone to practise everyday conversations with.
+
+Everyday Scenes gives learners a place to rehearse what to say when a familiar plan changes. If a café runs out of coffee, they can ask what else is available, take time to think, and practise a new order.
 
 [Open the live demo](https://adhityan924.github.io/everyday-scenes/) · [Three-minute walkthrough](docs/WALKTHROUGH.md#present-everyday-scenes-in-three-minutes) · [Architecture](docs/ARCHITECTURE.md)
 
@@ -8,7 +10,9 @@ Everyday Scenes helps people with Down syndrome rehearse what to say when a fami
 
 I’m from rural Tamil Nadu, India. Someone very close to my family has a son with Down syndrome. I saw firsthand how hard it was for his family to know what to practise with him at home. They searched Google for guidance and kept finding advice to seek specialist support. A school seemed like their best chance of finding it. The school they hoped could help was about 200 miles away and already had more applicants than places.
 
-That made me think about what Tavus could make possible at home. Maya can play the person at the café counter, tell the learner their usual drink is sold out, and give them time to ask what else is available. They can ask for a hint or try again at their own pace. Tamil is my mother tongue, and I wanted people to be able to rehearse in the language they might use in that café.
+That made me think about what Tavus could make possible at home. A family could share a link and open it on a phone they already use, without installing an app or creating an account. Maya can play the person at the café counter, tell the learner their usual drink is sold out, and give them time to ask what else is available. They can ask for a hint or try again at their own pace.
+
+Tamil is my mother tongue. I wanted people to be able to rehearse in the language they might use in that café, even when specialist support is far away.
 
 ## Try it
 
