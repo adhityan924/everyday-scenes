@@ -8,4 +8,4 @@
 | See how Maya is configured and how failed calls are handled | [Tavus integration](TAVUS-INTEGRATION.md) · [Maya's instructions](PAL-MCP-PRACTICE-PROMPT.txt) · [Scene knowledge](PAL-PRACTICE-SCENARIOS.md) |
 | Add a lesson or review the assistant's guardrails | [Course and assistant guide](COURSE-AND-ASSISTANT-GUIDE.md) |
 | See what ran and what still needs a live call | [Verification record](VERIFICATION.md) |
-| Work on the code with an agent | [Project rules](../AGENTS.md) · [Claude Code entry point](../CLAUDE.md) |
+| Work on the code with an agent | [Project instructions](../CLAUDE.md) |

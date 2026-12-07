@@ -179,7 +179,7 @@ The supporter opened Sam, chose **Try on my own** and turned pictures off. Sam e
 
 The local guide answered an ordinary setup question and gave calm boundaries for a fictional name, an attempt to obtain an answer, an assessment request, and an inappropriate request. Its reply omitted the fictional private text. The [practice prompt](COURSE-AND-ASSISTANT-GUIDE.md#pal-instructions) includes the rules for empathy, misuse, and privacy. The [first live prompt checks](COURSE-AND-ASSISTANT-GUIDE.md#first-live-prompt-checks) use fictional content and an adult reviewer.
 
-Before publication, the offline check verified 110 local links across 13 Markdown files and the `CLAUDE.md` import. The server served all 15 web assets byte for byte. Six private project paths returned HTTP 404.
+Before publication, the offline check verified 110 local links across 13 Markdown files and checked the agent instructions in use at the time. The server served all 15 web assets byte for byte. Six private project paths returned HTTP 404.
 
 ## Open validation
 
