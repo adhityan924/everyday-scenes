@@ -4,9 +4,11 @@
 
 ## Why I picked this
 
-I’m from rural Tamil Nadu, India. Someone very close to my family has a son with Down syndrome, and I saw firsthand how hard it was for his family to find support. A school they hoped could help was about 200 miles away and already had more applicants than places.
+I’m from rural Tamil Nadu, India. Someone very close to my family has a son with Down syndrome. I saw firsthand how hard it was for his family to know where to start. They wanted to help him at home and were trying to work out what to practise together.
 
-That made me think about the everyday moments that can be hard to rehearse. If you go to a café expecting coffee and it’s sold out, you might want time to think, a reminder of what you can ask, or another chance to try. I built Everyday Scenes to give learners those choices in a fictional setting. The goal is to make it easier to decide what to say when a similar moment happens in real life.
+They looked on Google for guidance. The advice they found kept pointing them to someone with specialist training. A school seemed like the place to find that support. The school they hoped could help was about 200 miles away and already had more applicants than places. They were still left wondering what they could do together at home.
+
+That made me think about the everyday moments Tavus could help people rehearse. If you go to a café expecting coffee and it’s sold out, Maya can play the person at the counter and give you time to ask what else is available. You can ask for a hint or try again. I built Everyday Scenes to give learners a place to practise deciding what to say before they face a similar moment in real life.
 
 Tamil is my mother tongue, and it mattered to me that practice could happen in the language someone actually uses at home. Maya’s Tavus conversations are configured for Tamil, English, Hindi, Telugu, Kannada, and Malayalam. Written lessons in the current prototype are in English. I’d like to see whether this kind of practice can help families who have limited access to specialist support, in Tamil Nadu and elsewhere. A pilot with learners and supporters would help us find out. [Tavus language support](https://docs.tavus.io/sections/conversational-video-interface/language-support)
 

@@ -6,9 +6,9 @@ Everyday Scenes helps people with Down syndrome rehearse what to say when a fami
 
 ## Why I built this
 
-I’m from rural Tamil Nadu, India. Someone very close to my family has a son with Down syndrome, and I saw firsthand how hard it was for his family to find support. A school they hoped could help was about 200 miles away and already had more applicants than places.
+I’m from rural Tamil Nadu, India. Someone very close to my family has a son with Down syndrome. I saw firsthand how hard it was for his family to know what to practise with him at home. They searched Google for guidance and kept finding advice to seek specialist support. A school seemed like their best chance of finding it. The school they hoped could help was about 200 miles away and already had more applicants than places.
 
-That made me think about small moments that are hard to rehearse, like finding out your usual drink is sold out or your bus route has changed. I wanted learners to have a place to ask for help, try a response, and go again at their own pace. Tamil is my mother tongue, and I wanted Maya to be able to practise with someone in the language they might use at home.
+That made me think about what Tavus could make possible at home. Maya can play the person at the café counter, tell the learner their usual drink is sold out, and give them time to ask what else is available. They can ask for a hint or try again at their own pace. Tamil is my mother tongue, and I wanted people to be able to rehearse in the language they might use in that café.
 
 ## Try it
 
