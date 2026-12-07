@@ -4,7 +4,7 @@
 
 ## Why I picked this
 
-I’m from rural Tamil Nadu. Someone very close to my family has a son with Down syndrome, and I saw firsthand how hard it was for his family to find support. A school they hoped could help was about 200 miles away and already had more applicants than places.
+I’m from rural Tamil Nadu, India. Someone very close to my family has a son with Down syndrome, and I saw firsthand how hard it was for his family to find support. A school they hoped could help was about 200 miles away and already had more applicants than places.
 
 That made me think about the everyday moments that can be hard to rehearse. If you go to a café expecting coffee and it’s sold out, you might want time to think, a reminder of what you can ask, or another chance to try. I built Everyday Scenes to give learners those choices in a fictional setting. The goal is to make it easier to decide what to say when a similar moment happens in real life.
 
