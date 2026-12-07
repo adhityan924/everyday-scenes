@@ -1,66 +1,53 @@
 # Everyday Scenes
 
-Everyday Scenes helps people with Down syndrome rehearse what to say when an everyday situation changes. At the café, coffee is sold out. The learner can ask what else is available, take a moment, and confirm a new choice. A parent, teacher, or chosen supporter can prepare the lesson and see which rounds the learner finished.
+Everyday Scenes helps people with Down syndrome rehearse what to say when a familiar plan changes. If the café runs out of coffee, a learner can ask what else is available, take time to think, and practise ordering something they want.
 
-All five courses offer written practice and optional live roleplay with Maya. Everyday Scenes checks written choices and saves progress. Maya uses Tavus Knowledge to run each roleplay. [Tavus setup](docs/TAVUS-INTEGRATION.md#connect-the-tested-bridge) · [Verification](docs/VERIFICATION.md#current-tavus-integration-check)
-
-[Open Everyday Scenes](https://adhityan924.github.io/everyday-scenes/) · [Three-minute demo](docs/WALKTHROUGH.md#present-everyday-scenes-in-three-minutes) · [Architecture](docs/ARCHITECTURE.md) · [Project documents](docs/README.md)
+[Open the live demo](https://adhityan924.github.io/everyday-scenes/) · [Three-minute walkthrough](docs/WALKTHROUGH.md#present-everyday-scenes-in-three-minutes) · [Architecture](docs/ARCHITECTURE.md)
 
 ## Why I built this
 
-I’m from rural Tamil Nadu. Through my mother’s small business, I met families raising children with Down syndrome. Parents told me about a school they hoped could help, roughly 200 miles away, that already had more applicants than places. At home, they were looking for ways to practise the moments that come up every day, like what to say when your usual order is unavailable or when the bus route changes.
+I’m from rural Tamil Nadu. Through my mother’s small business, I met families raising children with Down syndrome. Parents told me about a school roughly 200 miles away that they hoped could help. It already had more applicants than places, and families were trying to work out what they could practise together at home.
 
-I built Everyday Scenes so learners can rehearse those moments, ask for time or help, and decide what to do next. Tamil is my mother tongue, so I configured Maya’s Tavus video conversations to include Tamil alongside English, Hindi, Telugu, Kannada, and Malayalam. The app’s written lessons are in English. [Product brief](docs/PRODUCT.md#why-i-picked-this) · [Tavus language support](https://docs.tavus.io/sections/conversational-video-interface/language-support)
+That made me think about small moments that are hard to rehearse, like finding out your usual drink is sold out or your bus route has changed. I wanted learners to have a place to ask for help, try a response, and go again at their own pace. Tamil is my mother tongue, and I wanted Maya to be able to practise with someone in the language they might use at home.
 
-## Start here
+## Try it
 
-- **Practise a scene.** Choose **Start practicing**, then **Order at the Café**. Try the written rounds or choose **Practice with Maya** for a live roleplay. Use fictional details.
-- **Set up and review progress.** Choose **Set up for a learner**, then **Learner progress**. Choose Sam or add a fictional learner, choose the course and supports, and hand over the device.
-- **Choose a scene with Maya.** Select **Open practice with Maya** on the welcome page. Ask “Show me the choices” after joining. [Live call checklist](docs/WALKTHROUGH.md#verify-open-practice-and-the-other-courses)
+- **Go straight to Maya.** Choose **Start practicing**, **Order at the Café**, then **Practice with Maya**. When coffee is sold out, ask “What else is available?” From the home screen, **Open practice with Maya** lets you pick a scene during the call.
+- **Try written practice and see progress.** Choose **Set up for a learner**, open **Learner progress**, and select **Sam**. Set up the café with the supports you want. In written practice, choose **Tea** in round one and **Coffee** in round two, confirming each choice. Open **View Sam’s progress** from the recap. You can also add a fictional learner.
 
-The browser saves progress for fictional learners. Tavus supplies Maya's voice, roleplay, authored scenario knowledge and optional choice cards. Written practice remains available when video cannot start.
+The five courses cover a café, school office, bus change, workplace, and clinic. Written lessons are in English. Maya is configured for English, Tamil, Hindi, Telugu, Kannada, and Malayalam. Use fictional details in the demo. Live calls last up to three minutes. Written practice stays available if video can’t start or the demo reaches its [call limit](docs/TAVUS-INTEGRATION.md#connect-the-tested-bridge).
+
+## Architecture
+
+```mermaid
+flowchart LR
+    Host["GitHub Pages or local Python file server"] --> App["Everyday Scenes browser app"]
+    App --> Written["Authored lessons and written practice"]
+    App --> Setup["Supporter setup, guide and progress"]
+    Written -->|Confirmed practice round| Store["Browser storage"]
+    Setup <-->|Fictional profiles and progress| Store
+    App -->|Video opt-in and fictional scene| Embed["Managed Tavus Embed"]
+    Embed <-->|Session API and live call| Maya["Maya PAL on Tavus"]
+```
+
+- **The app** uses HTML, CSS, and JavaScript for the course catalog, written practice, and supporter tools. It checks written answers and saves confirmed rounds for a selected demo learner in browser storage. No app account or server database is required.
+- **Tavus** runs Maya’s video, dialogue, scenario Knowledge, and optional Canvas choice cards. One PAL serves all five scenes. The browser loads the managed Embed on demand. The Embed calls Tavus to start the session using a public deployment ID. A course launch supplies fictional context and a greeting. Open practice uses Maya’s scene picker. API keys and learner progress stay outside the Embed.
+
+[Module map](docs/ARCHITECTURE.md#find-the-code) · [Integration and privacy](docs/TAVUS-INTEGRATION.md) · [Maya’s prompt](docs/PAL-MCP-PRACTICE-PROMPT.txt) · [Scene knowledge](docs/PAL-PRACTICE-SCENARIOS.md)
 
 ## Run locally
 
-From this folder, run the following command with Python 3.
+Run `python3 app.py` from the repository root and open [http://127.0.0.1:8000](http://127.0.0.1:8000). Use that exact address for local video. The Python server serves the same browser files as GitHub Pages.
 
-```sh
-python3 app.py
-```
+## Verification
 
-Open [Everyday Scenes on localhost](http://127.0.0.1:8000). Choose **Start practicing** to browse courses, **Set up for a learner** to choose supports and view progress, or **Open practice with Maya** to choose a scene in a video call. Use this exact address for local video. Press Control-C in the terminal to stop the server. The local demo uses Python's standard library and browser-native JavaScript.
+The hosted Chrome check completed both written café rounds, joined a live Maya call, and returned to the course. In a separate hosted call, Maya replied in Tamil to a typed Tamil question. Simulated Tavus credit and call-limit failures confirmed that the written path stayed available. [Verification record](docs/VERIFICATION.md)
 
-## Reviewer paths
-
-**Course video.** Choose **Start practicing**, open a course, then choose **Practice with Maya**. This option is also available from the written recap. The back button above the video ends the call and returns to your starting screen. [Live acceptance checklist](docs/WALKTHROUGH.md#verify-open-practice-and-the-other-courses)
-
-The public demo allows one Maya call at a time, up to three minutes per call, and four starts per visitor per day within its eight-start daily limit. Both deployments use Tavus conversation credits. When a limit is reached or credits run out, written practice remains available. [Video configuration and limits](docs/TAVUS-INTEGRATION.md#connect-the-tested-bridge)
-
-**Written practice and learner progress.**
-
-1. Choose **Set up for a learner**, open **Learner progress**, then choose **Sam**. Select **Set up practice for Sam**, choose the café, and open the course.
-2. Choose **Start written practice**. Coffee is sold out. You can use **Ask a question (optional)** to see what else is available. Select **Tea**, then choose **Confirm choice**. Choose **Go to round 2**.
-3. Juice is sold out in round two. Select **Coffee** or **Tea**, choose **Confirm choice**, then choose **See recap**.
-4. Choose **View Sam’s progress** to see two finished café rounds. Return to **All learners** and open **Alex** to see a separate record.
-
-To start with an empty record, choose **Learner progress**, then **Add learner** and enter a fictional nickname. The new progress page opens with a link to set up practice.
-
-A learner can open any course directly. The [course catalog](docs/PRODUCT.md#course-catalog) covers the café, school office, bus change, workplace, and clinic. Use **Ask the guide** for setup questions. After confirming a choice in written practice, the learner can try saying the suggested phrase or continue.
-
-Written practice and help replies run locally. The open lesson resets on reload. Demo nicknames and written confirmations persist on this browser. Guest practice is unsaved. The demo uses no app account, database, or analytics. [Tavus call and progress boundary](docs/TAVUS-INTEGRATION.md#what-the-pal-learns-from-clicks)
-
-## Verify
-
-Use Node.js 20.11 or newer for the lesson, guide, progress and simulated PAL tests. Node.js is needed only to run the tests.
+Run the 28 lesson and Embed tests with Node.js 20.11 or newer. Run the five Python HTTP contract tests with the local app running.
 
 ```sh
 node --test tests/lesson.test.mjs
-```
-
-With the local app running, check the static file and disabled server-created-session contracts over HTTP.
-
-```sh
 python3 -m unittest discover -s tests -p test_tavus_http.py -v
 ```
 
-The [architecture](docs/ARCHITECTURE.md) shows the module boundaries and the learner walkthrough. The [course and assistant guide](docs/COURSE-AND-ASSISTANT-GUIDE.md) explains how to write a lesson and maintain the assistant's sources and limits. The [verification record](docs/VERIFICATION.md) lists the checks and evidence from the local demo.
+[Product brief, walkthroughs and project rules](docs/README.md)

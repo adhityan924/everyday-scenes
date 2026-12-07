@@ -1,10 +1,10 @@
 # Everyday Scenes architecture
 
-The Python process serves files from `web/` and the disabled Tavus endpoints on loopback. Lesson state and authored guide answers live in the browser. The browser sends no learner input to the server. The [endpoint contract and live handoff](TAVUS-INTEGRATION.md) explain the server boundary.
+GitHub Pages serves the reviewer app from `web/`. A Python process serves the same files locally. The browser runs written practice and supporter setup. For video, the browser loads the managed Tavus Embed, which starts the conversation with Tavus. See the [integration guide](TAVUS-INTEGRATION.md) for the data boundary and local endpoint stubs.
 
 ## Tech stack
 
-| Area | Current implementation and planned hosting |
+| Area | Current implementation |
 | --- | --- |
 | Frontend | Native HTML, CSS, and browser JavaScript ES modules. It has no frontend framework or compilation step. |
 | Content and data | Authored courses and guide answers in JavaScript. The active exercise lives in browser memory. Fictional nicknames and confirmed rounds are stored in browser local storage. |
@@ -15,25 +15,21 @@ The Python process serves files from `web/` and the disabled Tavus endpoints on 
 
 ```mermaid
 flowchart LR
-    Server[Python local file server] --> Page[Browser and guest navigation]
-    Server --> Offline[Offline Tavus status and session endpoints]
-    Page --> Practice[Practice interface]
-    Page --> Help[Parent and teacher help]
-    Help --> Progress[Choose or add a demo learner and review progress]
-    Progress --> Setup
-    Help --> Setup[Choose and apply starting supports]
-    Setup --> Practice
-    Courses[Authored courses and fictional choices] --> Practice
-    Practice --> Rules[Lesson state and validation]
-    Progress -->|New fictional nickname| Storage[Browser nicknames and progress flags]
-    Rules -->|Confirmed round for a demo learner| Storage
-    Storage --> Progress
-    Practice -->|Video opt-in and selected scene| Embed[Tavus managed Embed]
-    Page -->|Open practice with Maya| Embed
-    Embed --> Knowledge[Tavus scenario Knowledge and Canvas]
-    Help --> Status[Tavus readiness stub]
-    Help --> Answers[Approved answers and scope checks]
+    Pages["GitHub Pages"] -->|Serves web files| App
+    Local["Local Python file server"] -->|Serves web files| App
+    subgraph Browser["Learner or supporter browser"]
+        App["Everyday Scenes UI"]
+        App --> Practice["Authored courses and written lesson rules"]
+        App --> Support["Supporter setup, guide and progress"]
+        Practice -->|Confirmed rounds| Storage["Browser local storage"]
+        Support <-->|Fictional profiles and progress| Storage
+        App -->|Video opt-in and fictional scene| Embed["Managed Tavus Embed"]
+    end
+    Embed <-->|Session API and live call| PAL["Maya PAL on Tavus"]
+    PAL --- Content["Role and guardrails, scene Knowledge and optional Canvas cards"]
 ```
+
+Each course can pass its fictional scene and a greeting into the Embed. Open practice lets Maya offer the scene list. The live browser integration uses a public deployment ID. The local [Tavus endpoint stubs](TAVUS-INTEGRATION.md#local-endpoint-contract) stay disabled for server-created sessions.
 
 ## Learner walkthrough
 
@@ -64,13 +60,9 @@ flowchart LR
 
 The [video layout](TAVUS-INTEGRATION.md#where-the-pal-appears) gives Maya her own screen for all five courses. She uses Tavus Knowledge for the chosen roleplay and can offer Canvas cards. Open practice uses Maya's general greeting and scene picker. Written confirmations are the source of learner progress.
 
-## Delivery plan
+## Deployment and verification
 
-1. **Complete locally.** Restrict Maya's Embed to the loopback origin. Verify entry from a course, its recap, and Open practice. Check that each returns to its starting screen.
-2. **Verify the live calls.** Check the scene introductions, spoken choices, optional Canvas cards, and ending the call. Record each result in the verification log. [Live call checklist](WALKTHROUGH.md#verify-open-practice-and-the-other-courses)
-3. **Publish the reviewer links.** Share the clean repository and serve `web/` at a stable HTTPS URL. Allow that exact origin in Tavus. Open the repo and site from a fresh reviewer session. Exercise written and video practice on the hosted version, confirm both links open, and check that the reviewer has call capacity after the verification runs. The written walkthrough stays available if the call limit is reached.
-
-The [integration handoff](TAVUS-INTEGRATION.md#connect-the-tested-bridge) covers the live event sequence and acceptance checks. The [verification record](VERIFICATION.md) records current local proof.
+The [reviewer app](https://adhityan924.github.io/everyday-scenes/) and localhost use separate, origin-restricted deployments of the same PAL. The [GitHub Pages workflow](../.github/workflows/pages.yml) runs the Node tests and publishes only `web/`. See the [hosted verification](VERIFICATION.md#hosted-browser-check) for the café results and the [live checklist](WALKTHROUGH.md#verify-open-practice-and-the-other-courses) for follow-up call checks.
 
 ## Find the code
 
@@ -86,7 +78,7 @@ The [integration handoff](TAVUS-INTEGRATION.md#connect-the-tested-bridge) covers
 | [web/help.mjs](../web/help.mjs) | Map supported questions to authored answers and give explicit boundaries. |
 | [web/tavus.mjs](../web/tavus.mjs) | Load the pinned Embed, prepare course greetings and context, and manage call events. |
 | [web/tavus-config.mjs](../web/tavus-config.mjs) | Hold Maya's public deployment ID. An empty value hides the video options. |
-| [tests/lesson.test.mjs](../tests/lesson.test.mjs) and [tests/test_tavus_http.py](../tests/test_tavus_http.py) | Check the courses, help responses, and offline HTTP contract. |
+| [tests/lesson.test.mjs](../tests/lesson.test.mjs) and [tests/test_tavus_http.py](../tests/test_tavus_http.py) | Check the browser logic, simulated Embed events, and local HTTP contract. |
 
 ## Decisions and limits
 

@@ -135,7 +135,7 @@ Four reviewers checked the prompt and documentation, application behavior, inter
 | Interface | Verified the voluntary switch to writing before starting a call. Keyboard replay preserved a choice through pause and resume, cleared stale feedback from the status region, and reached the recap. The guide input and setup select borders measured 3.15:1 against their fill. At an emulated 390 CSS pixels, named setup and text-only practice fit without horizontal overflow. Choice rows were 67 pixels tall and the confirmation button was 50 pixels tall. |
 | Product and reviewer handoff | The README shows both the café video and written routes. The live checklist specifies both menus and what to observe when the learner asks for more time. Pilot measures distinguish finishing the exercise from taking part in the conversation. |
 
-The final reviewer found the app ready for local rehearsal. Before delivery, exercise the two café rounds in a joined call, then verify the hosted site and source repository from a fresh reviewer session. Check the exact allowed origin and available call capacity. [Live call checklist](WALKTHROUGH.md#verify-the-live-café) · [Delivery plan](ARCHITECTURE.md#delivery-plan)
+The final reviewer found the app ready for local rehearsal. Before delivery, exercise the two café rounds in a joined call, then verify the hosted site and source repository from a fresh reviewer session. Check the exact allowed origin and available call capacity. [Live call checklist](WALKTHROUGH.md#verify-the-live-café) · [Deployment and verification](ARCHITECTURE.md#deployment-and-verification)
 
 ## Welcome and setup check
 
