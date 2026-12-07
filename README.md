@@ -6,7 +6,7 @@ Everyday Scenes helps people with Down syndrome rehearse what to say when a fami
 
 ## Why I built this
 
-I’m from rural Tamil Nadu. Through my mother’s small business, I met families raising children with Down syndrome. Parents told me about a school roughly 200 miles away that they hoped could help. It already had more applicants than places, and families were trying to work out what they could practise together at home.
+I’m from rural Tamil Nadu. Someone very close to my family has a son with Down syndrome, and I saw firsthand how hard it was for his family to find support. A school they hoped could help was about 200 miles away and already had more applicants than places.
 
 That made me think about small moments that are hard to rehearse, like finding out your usual drink is sold out or your bus route has changed. I wanted learners to have a place to ask for help, try a response, and go again at their own pace. Tamil is my mother tongue, and I wanted Maya to be able to practise with someone in the language they might use at home.
 
