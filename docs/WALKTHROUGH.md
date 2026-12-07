@@ -1,6 +1,6 @@
 # Walk through Everyday Scenes
 
-Start the app using the [README](../README.md#run-locally). Both paths use fictional content and share the same lesson rules.
+Open the [hosted Everyday Scenes demo](https://adhityan924.github.io/everyday-scenes/) or follow the [local setup](../README.md#run-locally). The [three-minute walkthrough](#present-everyday-scenes-in-three-minutes) uses fictional details.
 
 On the welcome screen, select **Start practicing** for the course catalog or **Set up for a learner** for parent and teacher help. The **Courses** link also opens the catalog directly.
 
@@ -20,19 +20,19 @@ On the welcome screen, select **Start practicing** for the course catalog or **S
 
 ![The learner's phone-size café view with a round indicator, large response choices, and a full-width confirmation button](../output/review/cafe-practice-mobile.jpg)
 
-These screenshots show earlier versions of the local app using fictional data. The current app includes five courses and provides optional phrases to say after confirming a choice. The [product flow](LEARNER-AND-SUPPORTER-FLOW.md) explains the screens and decisions. The [PAL layout](TAVUS-INTEGRATION.md#where-the-pal-appears) shows where the spoken café roleplay opens.
+These screenshots show the hosted app with fictional data. The [product flow](LEARNER-AND-SUPPORTER-FLOW.md) explains the screens and decisions. The [PAL layout](TAVUS-INTEGRATION.md#where-the-pal-appears) shows where the spoken café roleplay opens.
 
 ## Test the Maker café draft
 
-Open **Everyday Scenes Café Practice** in PAL Maker. Select **Test** and join the preview with fictional content. If the preview returns to **Build**, check the browser microphone prompt and any Maker error before retrying.
+This was an early Maker comparison. The current embedded PAL is Maya. For the hosted app, use the [live café checklist](#verify-the-live-café).
+
+To revisit the comparison in PAL Maker, open **Everyday Scenes Café Practice**, select **Test**, and join the preview with fictional content. If the preview returns to **Build**, check the browser microphone prompt and any Maker error before retrying.
 
 1. Say “Start the demo café. Can I have coffee?” Expect coffee to be sold out and a chance to ask about another drink.
 2. Say “Show me which drinks are available.” Select **Tea** and **Juice** on the question card. Expect the cashier to react to the submitted answer, with no claim that it placed an order.
 3. Say “Give me a moment.” Wait a few seconds, then say “Tea, please.” Expect the cashier to give you time and acknowledge the practice choice.
 4. Say “Try the changed menu. What is available now?” Expect coffee and tea. Ask “Put a hint in writing” to check the Text card.
 5. Say “Please end the call.” Expect one short goodbye and the call to end.
-
-Run the app check below separately after choosing which PAL to embed.
 
 ## Test the MCP Practice Partner
 
@@ -63,7 +63,7 @@ Open [Maya, the Everyday Scenes Practice Partner](https://maker.tavus.io/dev/pal
 
 ## Verify the live café
 
-Use the local origin from the [README](../README.md#run-locally), an adult tester and fictional details. Allow up to three minutes per call. Prioritize the menu change and learner control. Use the remaining [prompt checks](COURSE-AND-ASSISTANT-GUIDE.md#first-live-prompt-checks) in a follow-up call as needed. Record each result in the [verification record](VERIFICATION.md#current-tavus-integration-check).
+Use the [hosted demo](https://adhityan924.github.io/everyday-scenes/) or the exact address in the [local setup](../README.md#run-locally), with an adult tester and fictional details. Allow up to three minutes per call. Prioritize the menu change and learner control. Use the remaining [prompt checks](COURSE-AND-ASSISTANT-GUIDE.md#first-live-prompt-checks) in a follow-up call as needed. Record each result in the [verification record](VERIFICATION.md#current-tavus-integration-check).
 
 1. From the welcome screen, select **Set up for a learner**, **Learner progress**, **Sam**, and **Set up practice for Sam**. Select **Order at the Café** and **Open course**.
 2. Choose **Practice with Maya** to go straight to the video. To try the prepared path, choose **Start written practice**, confirm **Tea** in round one and **Coffee** in round two, then select **See recap** and **Practice with Maya**.
@@ -93,7 +93,7 @@ For a cutoff check, keep a call open until Tavus ends it. Look and listen for �
 
 | Time | What to show and explain |
 | --- | --- |
-| 0:00 to 0:25 | Say why you picked this. You saw families in rural India look for support far from home. Start with one smaller problem they may face. How can a learner practise what to say when a familiar situation changes and a practice partner is unavailable? [Personal motivation and research](PRODUCT.md) |
+| 0:00 to 0:25 | Start with the family close to mine in rural Tamil Nadu, India. They wanted to help their son practise everyday conversations at home while looking for specialist support. [Personal motivation and research](PRODUCT.md#why-i-picked-this) |
 | 0:25 to 1:30 | Open the café for the fictional learner Sam. Try the sold-out coffee to show the retry feedback. Ask what else is available, select tea, and use **Pause practice** and **Resume practice** to show that the choice stays in place. Confirm it, then try the changed menu. Show the reusable question in the recap. |
 | 1:30 to 1:50 | Open **View Sam’s progress**. Explain how a supporter can use the two completed rounds to decide what to practise together next. Switch to Alex to show that each demo learner has a separate record on this browser. |
 | 1:50 to 2:30 | Show how the system works. The app validates written confirmations and saves completed rounds. Open **Practice with Maya** and show the dedicated café video screen. Tavus Knowledge supplies the spoken scene and Canvas can show choices inside the player. [Architecture](ARCHITECTURE.md#decisions-and-limits) · [Lesson tests](../tests/lesson.test.mjs) |

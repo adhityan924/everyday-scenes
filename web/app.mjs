@@ -249,7 +249,7 @@ function renderHelp() {
         <p>Ask the learner how they want help. For advice about a specific learner, speak with their teacher or a supporter they choose.</p>
         <details class="screen-guide">
           <summary>See the setup screen</summary>
-          <img src="./assets/setup-walkthrough.jpg" width="1280" height="1396" loading="lazy" alt="Set up practice shows course choices, practice levels and a preview of the optional answer pictures.">
+          <img src="./assets/setup-walkthrough.jpg" width="1280" height="1616" loading="lazy" alt="Set up practice shows course choices, practice levels and a preview of the optional answer pictures.">
         </details>
       </aside>
     </div>`;

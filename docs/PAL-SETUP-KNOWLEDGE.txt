@@ -1,4 +1,4 @@
-Everyday Scenes setup guide
+Everyday Scenes setup guide draft for a future supporter PAL
 
 Choose with the learner
 From the welcome screen, select Set up for a learner. Open Learner progress, choose a demo learner, and select Set up practice for them. Use Set up guest practice for an unsaved session. Choose a situation with the learner. Start practicing opens the course catalog directly.
@@ -7,12 +7,13 @@ From the welcome screen, select Set up for a learner. Open Learner progress, cho
 - Ask for supplies at the school office practices choosing an available supply for class.
 - Ask about a bus change practices checking which fictional bus still goes to the destination.
 - Ask for clearer instructions at work practices asking to see, hear, or get a short checklist for the first step.
+- Book a clinic appointment practices asking about available times for a fictional appointment.
 
 Choose starting supports
 Guided shows the first hint. Try on my own waits for the learner to request a hint. A learner can still ask for help in either mode. Show pictures with choices when the learner wants them. Use Open course to apply the selected preferences, or Cancel to leave without applying.
 
 Hand the device to the learner
-They can read or skip the preparation notes, start practice when ready, and confirm a choice. Ask a question lets them rehearse words they can use with the person in the scene. The reply uses the current options and keeps the choice with the learner. They can pause, ask for a hint, or read text aloud when device audio is available. The second round changes which option is available. Pausing preserves the current choice. The recap includes the practice question for another conversation.
+They can read or skip the preparation notes, start written practice when ready, and confirm a choice. Ask a question lets them rehearse words they can use with the person in the scene. The reply uses the current options and keeps the choice with the learner. They can pause, ask for a hint, or say the suggested confirmation phrase when it appears. The second round changes which option is available. Pausing preserves the current choice. The recap includes the practice question for another conversation. Practice with Maya opens a separate video roleplay from the course or recap.
 
 Guide limits
 Learner progress shows completed rounds for fictional profiles on this browser. It does not contain answers, scores, or live conversation records.

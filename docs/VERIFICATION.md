@@ -1,4 +1,4 @@
-# Local verification
+# Everyday Scenes verification
 
 ## Hosted browser check
 
@@ -7,6 +7,8 @@ GitHub Pages published the app over HTTPS from the personal Everyday Scenes repo
 Chrome opened **Practice with Maya** from the hosted café and joined a live Tavus call with both local media devices off. Maya greeted the visitor and replied to a typed practice question about the available drinks. **Back to course** closed the player and returned to written practice. Tavus recorded one start on the reviewer Embed and marked the call ended. Follow the microphone and card steps in the walkthrough for a spoken acceptance check. [Maya release](https://github.com/adhityan924/everyday-scenes/actions/runs/47616114582) · [Live checklist](WALKTHROUGH.md#verify-the-live-café)
 
 In a separate hosted call, a typed Tamil café question elicited a Tamil response that mentioned an available drink. The test observed Maya's utterance through the live Embed with the microphone and camera off. The saved PAL configuration includes English, Hindi, Tamil, Telugu, Kannada, and Malayalam. [Tavus language support](https://docs.tavus.io/sections/conversational-video-interface/language-support)
+
+An independent reviewer followed the submission links in Chrome. They reached Maya’s café video preview, returned to the course, and confirmed tea in written practice. This pass stopped at the preview for video. We also refreshed the setup, written practice, and supporter progress screenshots from the hosted app. [Walkthrough](WALKTHROUGH.md)
 
 ## Current Tavus integration check
 
@@ -64,7 +66,7 @@ The tester found the app's quiz options duplicated what Maya offered in conversa
 
 Three independent reviews covered learner flow, Tavus capabilities and the local app contract. Standalone Maya uses Tavus Knowledge and Canvas for offer-and-response practice in five scenes. The embedded café uses Maya for dialogue and optional Text or Image cards. Everyday Scenes records the confirmed choice and per-learner progress. [Integration decisions](TAVUS-INTEGRATION.md#make-the-café-practice-pal-led)
 
-Provider speech, seeing a Canvas hint in the embedded call, live handling of a changed menu, and guardrail responses require a joined call. Verify cross-call recall in a separate controlled test with fictional data and an isolated participant tag. The provider deployment is restricted to the local origin. The reviewer site and repository require separate publication.
+This earlier release check used the local deployment. The [hosted check](#hosted-browser-check) records the later reviewer deployment and joined café calls. Use the [live café checklist](WALKTHROUGH.md#verify-the-live-café) to follow up on spoken choices, Canvas hints, the changed menu and guardrail responses. Check cross-call recall separately with fictional data and an isolated participant tag.
 
 ## PAL Maker draft and Tutor comparison
 
@@ -177,7 +179,7 @@ The supporter opened Sam, chose **Try on my own** and turned pictures off. Sam e
 
 The local guide answered an ordinary setup question and gave calm boundaries for a fictional name, an attempt to obtain an answer, an assessment request, and an inappropriate request. Its reply omitted the fictional private text. The [practice prompt](COURSE-AND-ASSISTANT-GUIDE.md#pal-instructions) includes the rules for empathy, misuse, and privacy. The [first live prompt checks](COURSE-AND-ASSISTANT-GUIDE.md#first-live-prompt-checks) use fictional content and an adult reviewer.
 
-The final offline check verified 110 local links across 13 Markdown files and the `CLAUDE.md` import. The server served all 15 web assets byte for byte. Six private project paths returned HTTP 404. The reviewer handoff stays in this local folder until publication.
+Before publication, the offline check verified 110 local links across 13 Markdown files and the `CLAUDE.md` import. The server served all 15 web assets byte for byte. Six private project paths returned HTTP 404.
 
 ## Open validation
 

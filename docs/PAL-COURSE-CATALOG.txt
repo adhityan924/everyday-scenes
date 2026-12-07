@@ -1,4 +1,6 @@
-Everyday Scenes course catalog
+Everyday Scenes course catalog for the archived four-course Maker draft
+
+The current five-scene Maya source is PAL-PRACTICE-SCENARIOS.md.
 
 Course information is for explaining practice choices. In a live roleplay, use the role, round and availability supplied by the app. The catalog lists possible options for each course. The catalog does not say which options are available in the active round.
 

@@ -4,7 +4,7 @@
 /docs/VERIFICATION-HISTORY.md
 /output/pdf/
 /tmp/
-/output/my-pace-reviewer.zip
+/output/*-reviewer.zip
 /output/review/*
 !/output/review/cafe-practice-mobile.jpg
 !/output/review/supporter-progress.jpg

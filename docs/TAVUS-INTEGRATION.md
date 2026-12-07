@@ -134,7 +134,7 @@ For this demo, use Billing for minutes and Tavus MCP for deployment counts. If a
 
 ## Make the café practice PAL-led
 
-Maya introduces the café and plays the cashier. The learner can ask about the menu, make a spoken choice, ask for a card, or request more time. Maya draws both menus from Tavus Knowledge. To practise the changed menu, the learner can ask “Can we try another round?” and then order juice. The learner can leave the call and return to **Get ready** or the written recap.
+Maya introduces the café and plays the cashier. The learner can ask about the menu, make a spoken choice, ask for a card, or request more time. Maya draws both menus from Tavus Knowledge. To practise the changed menu, the learner can ask “Can we try another round?” and then ask for juice. If juice is sold out, they can ask what else is available and choose another drink. The learner can leave the call and return to **Get ready** or the written recap.
 
 | Tavus capability | Everyday Scenes use and acceptance check |
 | --- | --- |
