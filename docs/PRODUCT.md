@@ -1,6 +1,10 @@
 # Everyday Scenes product brief
 
-**A place to rehearse an everyday conversation.** Everyday Scenes is for people with Down syndrome who want to try a real-life situation with enough time to choose and ask for help. A parent, teacher, or chosen supporter can prepare the activity. The learner decides when to start, what help to use, and what to confirm.
+## Problem statement
+
+Some people with Down syndrome need extra time to understand what they hear or put a reply into words. If a bus is cancelled, a fast conversation can leave little time to ask about another route and check that it goes to the right stop.
+
+Everyday Scenes lets learners rehearse moments like this at their own pace through written exercises or live role-play with Maya, a Tavus video practice partner. A parent, teacher, or chosen supporter can prepare the activity. The learner decides when to start, what help to use, and what to confirm.
 
 ## Why I picked this
 
@@ -8,9 +12,9 @@ I’m from rural Tamil Nadu, India. Someone very close to my family has a son wi
 
 They looked on Google for guidance. The advice they found kept pointing them to someone with specialist training. A school seemed like the place to find that support. The school they hoped could help was about 200 miles away and already had more applicants than places. They were still left wondering what they could do together at home.
 
-That made me think about the everyday moments Tavus could help people rehearse. A family can open Everyday Scenes from a link on a phone they already use and choose written practice or a conversation with Maya. If you go to a café expecting coffee and it’s sold out, Maya can play the person at the counter and give you time to ask what else is available. You can ask for a hint or try again. I built it to give learners a place to practise deciding what to say before they face a similar moment in real life.
+That made me think about the everyday moments Tavus could help people rehearse. A family can use Everyday Scenes in a browser on a smartphone or laptop with an internet connection. If you go to a café expecting coffee and it’s sold out, Maya can play the person at the counter and give you time to ask what else is available. You can ask for a hint or try again. I built it to give learners a place to practise deciding what to say before they face a similar moment in real life.
 
-Tamil is my mother tongue, and it mattered to me that practice could happen in the language someone actually uses at home. Maya’s Tavus conversations are configured for Tamil, English, Hindi, Telugu, Kannada, and Malayalam. Written lessons in the current prototype are in English. I’d like to see whether this kind of practice can help families who have limited access to specialist support, in Tamil Nadu and elsewhere. A pilot with learners and supporters would help us find out. [Tavus language support](https://docs.tavus.io/sections/conversational-video-interface/language-support)
+Tamil is my mother tongue, so I wanted Maya to speak it. Tavus lets me enable other languages so learners elsewhere can practise with Maya in a language they use at home. Maya is configured for Tamil, English, Hindi, Telugu, Kannada, and Malayalam. Written lessons in the current prototype are in English. A pilot with learners and supporters could show how useful it is for families far from specialist support. [Tavus language support](https://docs.tavus.io/sections/conversational-video-interface/language-support)
 
 ## Why explore this
 

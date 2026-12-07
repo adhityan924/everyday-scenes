@@ -2,7 +2,9 @@
 
 ## Problem statement
 
-People with Down syndrome who live far from specialist support can struggle to find someone to practise everyday conversations with.
+Some people with Down syndrome need extra time to understand what they hear or put a reply into words. If a bus is cancelled, a fast conversation can leave little time to ask about another route and check that it goes to the right stop.
+
+Everyday Scenes lets learners rehearse moments like this at their own pace through written exercises or live role-play with Maya, a Tavus video practice partner.
 
 [Open the live demo](https://adhityan924.github.io/everyday-scenes/) · [Three-minute walkthrough](docs/WALKTHROUGH.md#present-everyday-scenes-in-three-minutes) · [Architecture](docs/ARCHITECTURE.md)
 
@@ -14,9 +16,9 @@ I’m from rural Tamil Nadu, India. Someone very close to my family has a son wi
 
 ## Where Tavus can help
 
-That made me think about what Tavus could make possible at home. A family could share a link and open it on a phone they already use, without installing an app or creating an account. Maya can play the person at the café counter, tell the learner their usual drink is sold out, and give them time to ask what else is available. They can ask for a hint or try again at their own pace.
+Maya plays the other person in the conversation. Learners can practise asking what changed, asking for another option, or saying they need a moment. They can ask for a hint or try the same scene again.
 
-Tamil is my mother tongue. I wanted people to be able to rehearse in the language they might use in that café, even when specialist support is far away.
+Tamil is my mother tongue, so I wanted Maya to speak it. Tavus lets me enable other languages so learners can practise with Maya in a language they use at home. Families can use Everyday Scenes in a browser on a smartphone or laptop with an internet connection.
 
 ## Try it
 
@@ -38,7 +40,7 @@ flowchart LR
     Embed <-->|Session API and live call| Maya["Maya PAL on Tavus"]
 ```
 
-- **The app** uses HTML, CSS, and JavaScript for the course catalog, written practice, and supporter tools. It checks written answers and saves confirmed rounds for a selected demo learner in browser storage. No app account or server database is required.
+- **The app** uses HTML, CSS, and JavaScript for the course catalog, written practice, and supporter tools. It checks written answers and saves confirmed rounds for a selected demo learner in browser storage.
 - **Tavus** runs Maya’s video, dialogue, scenario Knowledge, and optional Canvas choice cards. One PAL serves all five scenes. The browser loads the managed Embed on demand. The Embed calls Tavus to start the session using a public deployment ID. A course launch supplies fictional context and a greeting. Open practice uses Maya’s scene picker. API keys and learner progress stay outside the Embed.
 
 [Module map](docs/ARCHITECTURE.md#find-the-code) · [Integration and privacy](docs/TAVUS-INTEGRATION.md) · [Maya’s prompt](docs/PAL-MCP-PRACTICE-PROMPT.txt) · [Scene knowledge](docs/PAL-PRACTICE-SCENARIOS.md)

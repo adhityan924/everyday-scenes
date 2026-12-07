@@ -93,7 +93,7 @@ For a cutoff check, keep a call open until Tavus ends it. Look and listen for �
 
 | Time | What to show and explain |
 | --- | --- |
-| 0:00 to 0:25 | Start with the family close to mine in rural Tamil Nadu, India. They wanted to help their son practise everyday conversations at home while looking for specialist support. [Personal motivation and research](PRODUCT.md#why-i-picked-this) |
+| 0:00 to 0:25 | Explain why a change can be hard to respond to in a fast conversation. A cancelled bus leaves the learner working out what to ask and where the other route stops. Then share why I built this after seeing a family close to mine in rural Tamil Nadu, India, look for ways to practise at home. [Problem and personal motivation](PRODUCT.md#problem-statement) |
 | 0:25 to 1:30 | Open the café for the fictional learner Sam. Try the sold-out coffee to show the retry feedback. Ask what else is available, select tea, and use **Pause practice** and **Resume practice** to show that the choice stays in place. Confirm it, then try the changed menu. Show the reusable question in the recap. |
 | 1:30 to 1:50 | Open **View Sam’s progress**. Explain how a supporter can use the two completed rounds to decide what to practise together next. Switch to Alex to show that each demo learner has a separate record on this browser. |
 | 1:50 to 2:30 | Show how the system works. The app validates written confirmations and saves completed rounds. Open **Practice with Maya** and show the dedicated café video screen. Tavus Knowledge supplies the spoken scene and Canvas can show choices inside the player. [Architecture](ARCHITECTURE.md#decisions-and-limits) · [Lesson tests](../tests/lesson.test.mjs) |
